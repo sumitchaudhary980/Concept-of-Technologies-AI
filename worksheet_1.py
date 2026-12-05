@@ -194,7 +194,8 @@ result = np.concatenate((x, v), axis=0)
 
 print(result)
 
-#Task 7: Concatenate x and v. If you get an error, explain why.(Cimport numpy as np
+#Task 7: Concatenate x and v. If you get an error, explain why.(Correct)
+# import numpy as np
 
 x = np.array([[1, 2], [3, 5]])
 v = np.array([9, 10])
